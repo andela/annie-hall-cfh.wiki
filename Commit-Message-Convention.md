@@ -22,11 +22,13 @@ Subject line `<type>` should be:
 * fighting-style
 * fan-base
 * logo and so on.
+
 `<subject>` text should:
 
 use present tense: "save" not "saved" or "saving"
 not capitalize first letter i.e no "Carry to safety"
 not end with a dot (.)
+
 **Message body (optional)** If a body is to be written, it should:
 
 * written in present tense.
